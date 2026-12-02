@@ -13,8 +13,8 @@ For both algorithms, I worked with the CliffWalking environment in Gymnasium, wh
 
 ### Tools
 - Python
+- Jupyter Notebook
 - NumPy
 - Gymnasium
-- Jupyter Notebook
 
 I've added my notebooks and results here. I'll keep adding more as I learn other RL concepts.
